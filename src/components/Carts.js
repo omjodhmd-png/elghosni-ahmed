@@ -1,17 +1,18 @@
-import products from "./products.json"
+import products from "./products.json";
 
 function Carts() {
-    return(
-      <section>
-       {products.map((car)=>{
-        <img>{car.img}</img>;
-        <p>{car.title}</p>;
-        <p>{car.price}</p>
-       })}
-      </section>
-      
-    )
-    }
-  
-  export default Carts;
+  return (
+    <section className="products-grid">
+      {products.map((product, index) => (
+        <div key={index} className="product-card">
+          <img src={product.img} alt={product.title} />
+          <h3>{product.title}</h3>
+          <p className="price">{product.price}</p>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+export default Carts;
   
