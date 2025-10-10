@@ -1,41 +1,49 @@
 
 [
     {
+      
       "img":"ziit.png",
-     " title":"zit zaiton",
-      "price":"30dh"
-
-    },
-    {
-     "img":"Amelou-min.jpg",
-      "title":"Amelou",
-      "price":"200dh"
+      "title":"zit zaiton",
+      "price":30
 
     },
     {
       "img":"Argan-min.jpg",
       "title":"zit Argane",
-      "price":"300dh"
+      "price":300
      
     },
     {
+     "img":"Amelou-min.jpg",
+      "title":"Amelou",
+      "price":200
+
+    },
+   
+    {
       "img":"Chouwkyat-min.jpg",
       "title":"chouwkyat",
-      "price":"250dh"
+      "price":250
     
     
     },
     {
       "img":"Messouss-min.jpg",
       "title":"Amelou massos",
-      "price":"300dh"
+      "price":300
      
     },
     {
       "img":"Sider-min.jpg",
       "title":"Amelou massos",
-      "price":"300dh"
+      "price":300
    
+    },
+    {
+      "img":"Argan-min.jpg",
+      "title":"zit Argane",
+      "price":300
+     
     }
       
       
