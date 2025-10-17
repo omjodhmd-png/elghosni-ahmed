@@ -1,4 +1,3 @@
-
 import Information from './information';
 import React from 'react';
 import "./CartPage.css";
@@ -8,7 +7,6 @@ const CartPage = ({ cartItems, onRemove, goToHome }) => {
     
     
     const calculateTotal = () => {
-       
         return cartItems.reduce((total, item) => total + (item.price * item.quantity), 0).toFixed(2);
     };
     
@@ -16,8 +14,8 @@ const CartPage = ({ cartItems, onRemove, goToHome }) => {
     if (cartItems.length === 0) {
         return (
             <div className="cart-page-empty">
-                <h2>Cart items is emty</h2>
-                <button onClick={goToHome}>Go to shop</button>
+                <h2>Cart-page-empty</h2>
+                <button onClick={goToHome}>go to store</button>
             </div>
         );
     }
@@ -25,23 +23,23 @@ const CartPage = ({ cartItems, onRemove, goToHome }) => {
  
     return (
         <div className="cart-page">
-            <h2>Cart items</h2>
-            <button onClick={goToHome} className="back-btn">Go to home page</button>
+            <h2>Shopping Cart </h2>
+            <button onClick={goToHome} className="back-btn">go to home page</button>
             
             <table>
                 <thead>
                     <tr>
-                        <th>Product</th>
-                        <th>Price</th>
+                        <th>product</th>
+                        <th>price</th>
                         <th>Quntity</th>
-                        <th>som</th>
-                        <th>remove items</th>
+                        <th> some</th>
+                        <th>remove</th>
                     </tr>
                 </thead>
                 <tbody>
               
-                    {cartItems.map((item, index) => (
-                        <tr key={item.title}> 
+                    {cartItems.map((item) => (
+                        <tr key={item.id}> 
                             <td>{item.title}</td>
                             <td>{item.price} dh</td>
                             <td>{item.quantity}</td>
@@ -52,9 +50,9 @@ const CartPage = ({ cartItems, onRemove, goToHome }) => {
                                 <button 
                                     className="remove-btn" 
                                 
-                                    onClick={() => onRemove(item.title)} 
+                                    onClick={() => onRemove(item.id)} 
                                 >
-                                    remove❌
+                                    remove
                                 </button>
                             </td>
                         </tr>
@@ -63,10 +61,10 @@ const CartPage = ({ cartItems, onRemove, goToHome }) => {
             </table>
 
           
-            <h3> Total :{calculateTotal()} dh</h3>
+            <h3>  Total price :{calculateTotal()} dh</h3>
            <div><Information/></div>
            
-            <button className="checkout-btn">Confirm order and payment</button>
+            <button className="checkout-btn"> Confirm Order </button>
         </div>
     );
 };

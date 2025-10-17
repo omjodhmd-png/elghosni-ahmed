@@ -74,6 +74,7 @@
   line-height: 14px;
   justify-content: space-evenly;
   width: 60vw;
+  
   gap: 2rem;
   padding-left: 100px;
   padding-top: 50px;
@@ -109,7 +110,7 @@
 .product-card{
   
   width: 200px;
-  height: 300px;
+  height: 23rem;
   text-align: center;
   border-radius: 10px;
   box-shadow: 0 4px 20px rgba(0,0,0,0.15);
@@ -123,11 +124,11 @@
 }
 h1{
   text-align: center;
-  padding: rem;
+  
   padding-bottom: 3rem;
   color: #354417;
   padding: 30px;
-  margin-left: 100px;
+  margin-left: 60px;
 }
 .sidcart{
   display: flex;
@@ -191,4 +192,94 @@ h1{
   gap: 30px;
   
 }
+/* --- تنسيقات أزرار الإدارة (القائمة الجانبية وبطاقات المنتجات) --- */
 
+.manage-btn {
+  margin-top: 20px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #4E5D31; /* لون العنصر (الزيتوني الداكن) */
+  color: #F4F1E3; /* لون النص الفاتح */
+  width: 100%;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.manage-btn:hover {
+  background-color: #34495e; /* لون عند المرور بالماوس */
+}
+
+.edit-btn {
+  margin: 9px;
+  border: none;
+  border-radius: 10px;
+  background-color: #4E5D31;
+  height: 30px;
+  color: #F4F1E3;
+  width: 80px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.edit-btn:hover {
+  background-color: #34495e;
+}
+
+/* --- تنسيقات نموذج إضافة/تعديل المنتج (ProductForm.jsx) --- */
+
+.product-form {
+  max-width: 500px;
+  margin: 50px ;
+  margin-left: 230px;
+  padding: 30px;
+  background-color: #F4F1E3; /* خلفية فاتحة للنموذج */
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15); /* نفس ظل بطاقة المنتج */
+}
+
+.product-form h2 {
+  color: #354417; /* لون العنوان الغامق */
+  text-align: center;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #354417;
+  padding-bottom: 10px;
+}
+
+.product-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; /* لضمان عدم تجاوز العرض المحدد */
+  font-size: 16px;
+}
+
+.product-form button {
+  padding: 10px 20px;
+  margin-left: 90px;
+  border: none;
+  border-radius: 10px;
+  background-color: #4E5D31;
+  color: #F4F1E3;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-right: 10px;
+}
+
+/* زر الحفظ/الإضافة */
+.product-form button[type="submit"] {
+  background-color: #354417; 
+}
+
+.product-form button[type="submit"]:hover {
+  background-color: #4E5D31;
+}
+
+/* زر الإلغاء */
+.product-form button:hover:not([type="submit"]) {
+  background-color: #34495e;
+}

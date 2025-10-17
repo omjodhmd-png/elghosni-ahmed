@@ -1,50 +1,44 @@
-
 [
-    {
-      
-      "img":"ziit.png",
-      "title":"zit zaiton",
-      "price":30
-
-    },
-    {
-      "img":"Argan-min.jpg",
-      "title":"zit Argane",
-      "price":300
-     
-    },
-    {
-     "img":"Amelou-min.jpg",
-      "title":"Amelou",
-      "price":200
-
-    },
-   
-    {
-      "img":"Chouwkyat-min.jpg",
-      "title":"chouwkyat",
-      "price":250
-    
-    
-    },
-    {
-      "img":"Messouss-min.jpg",
-      "title":"Amelou massos",
-      "price":300
-     
-    },
-    {
-      "img":"Sider-min.jpg",
-      "title":"Amelou massos",
-      "price":300
-   
-    },
-    {
-      "img":"Argan-min.jpg",
-      "title":"zit Argane",
-      "price":300
-     
-    }
-      
-      
+  {
+    "id": 1,
+    "img":"ziit.png",
+    "title":"Huile d'olive extra vierge bio (750ml)",
+    "price":150
+  },
+  {
+    "id": 2,
+    "img":"Argan-min.jpg",
+    "title":"Huile d'Argan (250ml)",
+    "price":300
+  },
+  {
+   "id": 3,
+   "img":"Amelou-min.jpg",
+    "title":"Amlou Amandes",
+    "price":200
+  },
+  {
+    "id": 4,
+    "img":"Chouwkyat-min.jpg",
+    "title":"Olives de table Beldi Marinées",
+    "price":60
+  },
+  {
+    "id": 5,
+    "img":"Messouss-min.jpg",
+    "title":"Tapenade d'olives noires",
+    "price":90
+  },
+  {
+    "id": 6,
+    "img":"Sider-min.jpg",
+    "title":"Miel naturel Sider",
+    "price":250
+  },
+  {
+    "id": 7,
+    "img":"Argan-min.jpg",
+    "title":"Huile d'Argan (1L)",
+    "price":1000
+  } 
 ]

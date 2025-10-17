@@ -1,6 +1,4 @@
-import { Link } from "react-router-dom";
-
-function Sidebar() {
+function Sidebar({ goToManageProducts }) {
   return (
     <div className="sidebar">
       <div className="sidebar-header">
@@ -16,7 +14,8 @@ function Sidebar() {
         </ul>
       </nav>
       <div className="sidebar-footer">
-      
+
+        <button onClick={goToManageProducts} className="manage-btn">Add product</button>
       </div>
     </div>
   );
