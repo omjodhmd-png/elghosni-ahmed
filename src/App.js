@@ -4,8 +4,13 @@ import "./App.css";
 import Carts from "./components/Carts";
 import Navbar from "./components/Navbar";
 import CartPage from "./components/CartPage";
+import Test from "./components/Test";
 
 function App() {
+    const ary=[{
+        name:"ahmed",
+        tell:"07374758"
+     }];
    
     const [cartItems, setCartItems] = useState([]);
     const [currentPage, setCurrentPage] = useState('home'); 
@@ -61,11 +66,12 @@ function App() {
     };
   return (
        <section>
-    
+           
              <div ><Navbar/></div>
              <div className="sidcart">
         
                   <div><Sidebar /></div>
+                  <div><Test/></div>
                   <div>
                      {renderPage()}
                   </div>

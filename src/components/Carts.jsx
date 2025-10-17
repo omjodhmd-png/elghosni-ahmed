@@ -4,7 +4,6 @@ function Carts({onAdd,goToCard}) {
   return (
     <div className="products-grid">
       {products.map((product) => (
-
         <div key={product.title} className="product-card">
 
 
@@ -19,9 +18,9 @@ function Carts({onAdd,goToCard}) {
 
           <button className="bott" onClick={()=>onAdd(product)} >add to card</button>
 
-
-
           <button onClick={goToCard} className="gotocard">Go To Card</button>
+        
+          
         </div>
       ))}
     </div>
@@ -29,3 +28,23 @@ function Carts({onAdd,goToCard}) {
 }
 
 export default Carts;
+
+
+
+// const addcomende = (e)=>{
+//   e.preventDefault;
+//   if(!nom || !prenom){
+//     alert("3afak 3mr hadchi")
+//     return;
+//   }
+// }
+// const {addcomende}=useAhmed()
+
+
+
+
+
+
+
+
+

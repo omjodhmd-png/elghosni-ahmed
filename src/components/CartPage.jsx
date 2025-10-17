@@ -3,6 +3,7 @@ import Information from './information';
 import React from 'react';
 import "./CartPage.css";
 
+
 const CartPage = ({ cartItems, onRemove, goToHome }) => {
     
     
@@ -44,7 +45,6 @@ const CartPage = ({ cartItems, onRemove, goToHome }) => {
                             <td>{item.title}</td>
                             <td>{item.price} dh</td>
                             <td>{item.quantity}</td>
-                            
                            
                             <td>{(item.price * item.quantity).toFixed(2)} dh</td>
                             
@@ -65,6 +65,7 @@ const CartPage = ({ cartItems, onRemove, goToHome }) => {
           
             <h3> Total :{calculateTotal()} dh</h3>
            <div><Information/></div>
+           
             <button className="checkout-btn">Confirm order and payment</button>
         </div>
     );
